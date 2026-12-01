@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="142" viewBox="0 0 740 142" role="img" aria-labelledby="title description">
+  <title id="title">Academic document workflow</title>
+  <desc id="description">Four stages: inspect Word styles, edit the relevant DOCX content, verify the layout, and deliver the editable Word document.</desc>
+  <rect x="1" y="1" width="738" height="140" rx="12" fill="#f6f8fa" stroke="#c8d1dc" stroke-width="2"/>
+  <defs>
+    <path id="arrow" d="M0 0h28m-6-6 6 6-6 6" fill="none" stroke="#64758a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </defs>
+  <use href="#arrow" x="170" y="53"/>
+  <use href="#arrow" x="356" y="53"/>
+  <use href="#arrow" x="544" y="53"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif" text-anchor="middle">
+    <g transform="translate(62 22)">
+      <rect width="58" height="58" rx="9" fill="#ddf4ff"/>
+      <path d="M17 12h17l7 7v27H17zM34 12v8h7M23 28h12m-12 7h12" stroke="#0969a2" fill="none" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round"/>
+      <text x="29" y="91" font-size="21" font-weight="700" fill="#233247">Read styles</text>
+    </g>
+    <g transform="translate(249 22)">
+      <rect width="58" height="58" rx="9" fill="#ffebe9"/>
+      <path d="m16 42 2-8 19-19a3 3 0 0 1 4 0l2 2a3 3 0 0 1 0 4L24 40l-8 2zm18-24 6 6M18 34l6 6" stroke="#b4423b" fill="none" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="29" y="91" font-size="21" font-weight="700" fill="#233247">Edit DOCX</text>
+    </g>
+    <g transform="translate(435 22)">
+      <rect width="58" height="58" rx="9" fill="#fff3ca"/>
+      <path d="M15 13h24v9M15 13v31h15m-9-23h12m-12 7h6m-6 7h4m15 3 6 6" stroke="#7c5700" fill="none" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="35" cy="33" r="7" stroke="#7c5700" fill="none" stroke-width="2.25"/>
+      <text x="29" y="91" font-size="21" font-weight="700" fill="#233247">Check layout</text>
+    </g>
+    <g transform="translate(622 22)">
+      <rect width="58" height="58" rx="9" fill="#dafbe1"/>
+      <path d="M29 13c5 4 9 5 14 6v9c0 8-5 14-14 18-9-4-14-10-14-18v-9c5-1 9-2 14-6zM23 29l4 4 8-8" stroke="#1a6330" fill="none" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round"/>
+      <text x="29" y="91" font-size="21" font-weight="700" fill="#233247">Deliver Word</text>
+    </g>
+  </g>
+</svg>
